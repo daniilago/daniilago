@@ -1,63 +1,115 @@
-<!-- CABEÇALHO / APRESENTAÇÃO -->
-# Olá, eu sou o [Seu Nome] 👋
+# Daniel Lago
 
-**[Seu Título ou Área de Atuação, ex: Desenvolvedor Full-Stack | Estudante de Ciência da Computação]**
+\<div align="center">
 
-[Escreva aqui 2 ou 3 linhas sobre você: o que você estuda ou trabalha, que tipo de problema gosta de resolver e o que está explorando no momento.]
+### Aspiring Full Stack Developer 💻
 
-- 🔭 Atualmente trabalhando em: **[Nome do Projeto ou Empresa]**
-- 🌱 Estudando e aprofundando em: **[Tecnologia ou Área]**
-- 💬 Pode me chamar para falar sobre: **[Assunto 1, Assunto 2]**
-- 📫 Como me encontrar: **[seu-email@exemplo.com]**
+*Building, learning and turning ideas into code.*
 
----
+&#x20; \<a href="[https://github.com/daniilago](https://github.com/daniilago)">     \<img src="[https://img.shields.io/badge/GitHub-daniilago-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-daniilago-181717?style=for-the-badge\&logo=github)" />   \</a>
 
-<!-- LINKS E REDES SOCIAIS (Badges clicáveis) -->
-### 🌐 Conecte-se comigo
+&#x20; \<a href="[https://github.com/daniilago?tab=repositories](https://github.com/daniilago?tab=repositories)">     \<img src="[https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
-[![Portfólio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://seu-site.com)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
+\</div>
 
 ---
 
-<!-- STACK DE TECNOLOGIAS -->
-### 🛠️ Tecnologias e Ferramentas
+## 👨‍💻 About Me
 
-**Linguagens**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+Hello! I'm Daniel, a Computer Science student and an aspiring **Full Stack Developer** from Brazil.
 
-**Frameworks & Bibliotecas**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+I'm passionate about technology, software development and problem-solving. I enjoy exploring different areas of computer science, developing projects and constantly learning new technologies.
 
-**Banco de Dados & Infraestrutura**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+My goal is to become a well-rounded developer, capable of building complete applications, from intuitive user interfaces to efficient backend systems.
+
+- 🎯 **Goal:** Become a Full Stack Developer.
+- 🌱 **Currently learning:** Web Development and Software Engineering.
+- 💻 **Interests:** Backend, Frontend, Algorithms and Software Architecture.
+- 🚀 **Always looking for:** New challenges and opportunities to learn.
 
 ---
 
-<!-- PROJETOS EM DESTAQUE (Opcional caso queira ir além dos Pins do GitHub) -->
-### 🚀 Projetos em Destaque
+## 🛠️ Tech Stack
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[Nome do Projeto 1](https://github.com/SEU-USUARIO/repo-1)** | Breve resumo do que o projeto faz e qual problema resolve. | `Python`, `React` |
-| **[Nome do Projeto 2](https://github.com/SEU-USUARIO/repo-2)** | Breve resumo do que o projeto faz e qual problema resolve. | `C++`, `Linux` |
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" />
+\</p>
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</p>
+
+### Tools & Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode](https://skillicons.dev/icons?i=git,github,linux,vscode)" />
+\</p>
+
+### Other Technologies & Interests
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Mathematical Optimization
+- Operations Research
+- Ant Colony Optimization (ACO)
 
 ---
 
-<!-- ESTATÍSTICAS DO GITHUB (Lembre-se de trocar SEU-USUARIO nos dois links abaixo) -->
-### 📊 Estatísticas no GitHub
+## 🚀 Featured Projects
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
+\<div align="center">
+
+&#x20; \<a href="[https://github.com/daniilago/auction-frontend](https://github.com/daniilago/auction-frontend)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-frontend&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=daniilago\&repo=auction-frontend\&theme=tokyonight\&hide_border=true)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/daniilago/auction-backend](https://github.com/daniilago/auction-backend)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-backend&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=daniilago\&repo=auction-backend\&theme=tokyonight\&hide_border=true)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/daniilago/portifolio](https://github.com/daniilago/portifolio)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=portifolio&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=daniilago\&repo=portifolio\&theme=tokyonight\&hide_border=true)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/daniilago/http_protocol](https://github.com/daniilago/http_protocol)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=http_protocol&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=daniilago\&repo=http_protocol\&theme=tokyonight\&hide_border=true)" />
+&#x20; \</a>
+
+\</div>
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+&#x20; \<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=daniilago&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=daniilago\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+
+&#x20; \<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=daniilago&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=daniilago\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+&#x20; \<br/>
+
+&#x20; \<img src="[https://streak-stats.demolab.com?user=daniilago&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=daniilago\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🤝 Connect with Me
+
+\<div align="center">
+
+&#x20; \<a href="[https://github.com/daniilago](https://github.com/daniilago)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+*"Great things are built one line of code at a time."* 🚀
+
+\</div>
