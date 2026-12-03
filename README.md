@@ -1,118 +1,77 @@
-# Daniel Lago
-
 <div align="center">
 
-### Aspiring Full Stack Developer 💻
+<img src="assets/header.gif" alt="Header" width="100%" />
 
-*Building, learning and turning ideas into code.*
+<br/><br/>
+
+# Daniel Lago
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=460&lines=Computer+Science+student;Aspiring+Full+Stack+Developer;Building+things+one+line+at+a+time" alt="Typing SVG" />
+
+<br/>
 
 <a href="https://github.com/daniilago">
-  <img src="https://img.shields.io/badge/GitHub-daniilago-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" />
 </a>
 <a href="https://github.com/daniilago?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Repositories-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" />
 </a>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## About
 
-Hello! I'm Daniel, a Computer Science student and an aspiring **Full Stack Developer** from Brazil.
+Computer Science student from Brazil, focused on becoming a **Full Stack Developer**. I like building complete applications, from the interface to the backend, and I enjoy the more mathematical side of computing: algorithms and optimization.
 
-I'm passionate about technology, software development and problem-solving. I enjoy exploring different areas of computer science, developing projects and constantly learning new technologies.
+- **Currently learning:** Web Development and Software Engineering
+- **Interests:** Backend, Frontend, Algorithms, Software Architecture
+- **Also into:** Mathematical Optimization, Operations Research, Ant Colony Optimization (ACO)
 
-My goal is to become a well-rounded developer, capable of building complete applications, from intuitive user interfaces to efficient backend systems.
+<br/>
 
-- 🎯 **Goal:** Become a Full Stack Developer.
-- 🌱 **Currently learning:** Web Development and Software Engineering.
-- 💻 **Interests:** Backend, Frontend, Algorithms and Software Architecture.
-- 🚀 **Always looking for:** New challenges and opportunities to learn.
+## Stack
 
----
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,git,github,linux,vscode&theme=dark" />
 
-## 🛠️ Tech Stack
+<br/>
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-</p>
-
-### Other Technologies & Interests
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Mathematical Optimization
-- Operations Research
-- Ant Colony Optimization (ACO)
-
----
-
-## 🚀 Featured Projects
+## Projects
 
 <div align="center">
 
 <a href="https://github.com/daniilago/auction-frontend">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-frontend&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-frontend&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d" />
 </a>
 <a href="https://github.com/daniilago/auction-backend">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-backend&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=auction-backend&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d" />
 </a>
+<br/>
 <a href="https://github.com/daniilago/portifolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=portifolio&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=portifolio&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d" />
 </a>
 <a href="https://github.com/daniilago/http_protocol">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=http_protocol&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=daniilago&repo=http_protocol&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d" />
 </a>
 
 </div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=daniilago&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniilago&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=daniilago&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Connect with Me
+## Stats
 
 <div align="center">
 
-<a href="https://github.com/daniilago">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=daniilago&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniilago&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-*"Great things are built one line of code at a time."* 🚀
+<sub>"Great things are built one line of code at a time."</sub>
 
 </div>
