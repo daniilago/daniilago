@@ -1,12 +1,8 @@
 <div align="center">
-
-<img src="assets/header.gif" alt="Header" width="100%" />
-
-<br/><br/>
-
+  
 # Daniel Lago
 
-<img src="assets/name-gif.gif" alt="Animation" width="320" />
+<img src="assets/f5cc882eaa11aff3d06e02ebd6dbe4aa.gif" alt="Animation" width="800" />
 
 <br/>
 
@@ -14,33 +10,28 @@
 
 <br/>
 
-<a href="https://github.com/daniilago">
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" />
-</a>
-<a href="https://github.com/daniilago?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" />
-</a>
-<a href="https://www.linkedin.com/in/SEU-USUARIO">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117&color=30363d" />
-</a>
+<a href="https://github.com/daniilago"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/daniel-lago-669766233/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117&color=30363d" /></a>&nbsp;&nbsp;<a href="mailto:SEU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117&color=30363d" /></a>
 
 </div>
 
 <br/>
 
-## About
+## About Me
 
-Computer Science student from Brazil, focused on becoming a **Full Stack Developer**. I like building complete applications, from the interface to the backend, and I enjoy the more mathematical side of computing: algorithms and optimization.
+Computer Science student from Brazil, focused on becoming a **Full Stack Developer**. I like building complete applications, from the interface to the backend.
 
-- **Currently learning:** Web Development and Software Engineering
-- **Interests:** Backend, Frontend, Algorithms, Software Architecture
-- **Also into:** Mathematical Optimization, Operations Research, Ant Colony Optimization (ACO)
+- **Currently learning:** Web Development
+- **Interests:** Backend, Frontend, Algorithms, Software Development
 
 <br/>
 
 ## Stack
 
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,git,github,linux,vscode&theme=dark" />
+
+</div>
 
 <br/>
 
