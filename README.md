@@ -18,9 +18,10 @@
 
 ## About Me
 
-Computer Science student from Brazil, focused on becoming a **Full Stack Developer**. I like building complete applications, from the interface to the backend.
+Computer Science student at UFSJ (Federal University of São João del-Rei), Brazil, focused on becoming a **Full Stack Developer**. I like building complete applications, from the interface to the backend.
 
 - **Currently learning:** Web Development
+- **Currently building:** A full-stack auction management system (React, MUI and Django REST)
 - **Interests:** Backend, Frontend, Algorithms, Software Development
 
 <br/>
@@ -39,12 +40,40 @@ Computer Science student from Brazil, focused on becoming a **Full Stack Develop
 
 <div align="center">
 
-| Project | Description | Stack |
-|---|---|---|
-| [auction-frontend](https://github.com/daniilago/auction-frontend) | Frontend of an auction management system | React, MUI |
-| [auction-backend](https://github.com/daniilago/auction-backend) | REST API for the auction management system | Django REST |
-| [face-recognition](https://github.com/daniilago/face-recognition) | Face recognition application | Python |
-| [http_protocol](https://github.com/daniilago/http_protocol) | HTTP protocol implementation | C |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daniilago/auction-frontend">auction-frontend</a></h3>
+      <sub>Frontend of an auction management system</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+      <img src="https://img.shields.io/badge/MUI-0d1117?style=flat-square&logo=mui&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daniilago/auction-backend">auction-backend</a></h3>
+      <sub>REST API for the auction management system</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+      <img src="https://img.shields.io/badge/REST-0d1117?style=flat-square&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daniilago/face-recognition">face-recognition</a></h3>
+      <sub>Face recognition application</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daniilago/http_protocol">http_protocol</a></h3>
+      <sub>HTTP protocol implementation</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=58a6ff&labelColor=0d1117&color=30363d" />
+    </td>
+  </tr>
+</table>
+
+</div>
 
 </div>
 
